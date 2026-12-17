@@ -6,7 +6,7 @@
 
 [Website](https://wilmergarzon.com.co/) · [LinkedIn](https://www.linkedin.com/in/wegalfonso/) · [Google Scholar](https://scholar.google.es/citations?user=2PqYqmwAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-5920-2278)
 
-I build systems that help people find evidence in documents and use it to make decisions. In industry, I combine optical character recognition (OCR) with retrieval-augmented generation (RAG) so teams can search scanned records and check answers against the original text.
+I am a computer engineer and mathematician with two PhD degrees from **IMT Atlantique (France)** and **Escuela Colombiana de Ingeniería Julio Garavito (Colombia)**, and over 18 years of experience in academia, research and industry. I combine applied research with technology leadership, developing enterprise AI solutions involving optical character recognition (OCR), retrieval-augmented generation (RAG) and large language models (LLMs).
 
 I direct the **Master’s Program in Data Science** at Escuela Colombiana de Ingeniería Julio Garavito, where I am an associate professor. My work spans more than 18 years in research, teaching and industry. I also founded **Colombia Data Summit**.
 
