@@ -6,7 +6,7 @@
 
 [Sitio web](https://wilmergarzon.com.co/) · [LinkedIn](https://www.linkedin.com/in/wegalfonso/) · [Google Scholar](https://scholar.google.es/citations?user=2PqYqmwAAAAJ&hl=es&oi=ao) · [ORCID](https://orcid.org/0000-0002-5920-2278)
 
-Desarrollo sistemas que ayudan a encontrar información en documentos y a tomar decisiones con base en ella. En proyectos empresariales combino el reconocimiento óptico de caracteres (OCR) con la generación aumentada por recuperación (RAG) para que los equipos puedan consultar documentos digitalizados y contrastar las respuestas con el texto original.
+Soy ingeniero de sistemas y matemático, con dos títulos de doctor otorgados por **IMT Atlantique (Francia)** y la **Escuela Colombiana de Ingeniería Julio Garavito (Colombia)**, y más de 18 años de experiencia en la academia, la investigación y la industria. Combino la investigación aplicada con el liderazgo tecnológico, desarrollando soluciones empresariales de inteligencia artificial que integran reconocimiento óptico de caracteres (OCR), generación aumentada por recuperación (RAG) y modelos de lenguaje de gran tamaño (LLM).
 
 Dirijo la **Maestría en Ciencia de Datos** de la Escuela Colombiana de Ingeniería Julio Garavito, donde soy profesor asociado. Cuento con más de 18 años de experiencia en investigación, docencia y proyectos empresariales. También soy fundador de **Colombia Data Summit**.
 
