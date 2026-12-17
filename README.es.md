@@ -2,7 +2,7 @@
 
 # Wilmer Garzón-Alfonso, PhD
 
-**Ingeniero de sistemas y matemático especializado en inteligencia artificial aplicada y ciencia de datos**
+**Investigador en Inteligencia Artificial y Ciencia de Datos | IA Empresarial y Liderazgo Tecnológico**
 
 [Sitio web](https://wilmergarzon.com.co/) · [LinkedIn](https://www.linkedin.com/in/wegalfonso/) · [Google Scholar](https://scholar.google.es/citations?user=2PqYqmwAAAAJ&hl=es&oi=ao) · [ORCID](https://orcid.org/0000-0002-5920-2278)
 
